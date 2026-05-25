@@ -1,0 +1,30 @@
+# ============================================================
+# requirements.txt — LiveOps Autonomous Ecommerce
+# ============================================================
+
+# LLM / Multi-modal orchestration
+langchain>=0.3.0
+langchain-openai>=0.2.0
+openai>=1.50.0
+
+# Configuration
+PyYAML>=6.0.2
+
+# Data handling & serialization
+pydantic>=2.9.0
+
+# Async HTTP for batch API calls
+aiohttp>=3.10.0
+httpx>=0.27.0
+
+# Image processing (for base64 encoding / resizing)
+Pillow>=10.4.0
+
+# Rich terminal output for demo
+rich>=13.9.0
+
+# Utilities
+asttokens>=2.4.0
+requests>=2.32.0
+tenacity>=9.0.0
+tqdm>=4.66.0
